@@ -2,9 +2,25 @@
 
 ## ASIC layout at 100 MHz
 
-LibreLane 3.0.17 routed the `ALU` core with the sky130A high-density standard-cell library. At the 10 ns clock target, the worst setup slack was **+0.279 ns** and the worst hold slack was **+0.109 ns** across nine extracted timing corners. Setup and hold total negative slack were zero. [Final GDSII](ASIC_PORT/final/gds/ALU.gds) · [Build report](ASIC_PORT/STATUS.md) · [Per-corner timing](ASIC_PORT/evidence/signoff-corners.csv)
+LibreLane 3.0.17 routed the `ALU` core using the sky130A high-density standard-cell library. [Final GDSII](ASIC_PORT/final/gds/ALU.gds) · [Build report](ASIC_PORT/STATUS.md)
 
-Routing, Magic and KLayout reported zero DRC violations. Antenna checks passed and LVS matched. The final rerouted netlist passed all 767 functional vectors and 226 ordered results, including reset during multiply and divide. [Signoff and simulation evidence](ASIC_PORT/evidence)
+![Final routed layout of the nine-operation ALU core, 189.380 by 200.100 micrometres](ASIC_PORT/final/render/ALU.png)
+
+### Implementation and verification results
+
+| Measurement | Result |
+|---|---|
+| Layout dimensions | 189.380 × 200.100 µm |
+| Standard cells | 2,048 total, including 215 sequential cells |
+| Clock closure | 100 MHz (10 ns) across 9 extracted corners |
+| Worst setup slack | +0.279 ns |
+| Worst hold slack | +0.109 ns |
+| Total negative slack | 0 ns for setup and hold at every corner |
+| Physical verification | 0 routing, Magic and KLayout DRC violations. 0 antenna violations. LVS matched. |
+| Routed-netlist simulation | 767 functional vectors and 226 ordered results passed, including reset during multiply and divide |
+| Arty A7-100T board test | All 8 operations across two runs passed result, flag and latency checks |
+
+[Per-corner timing](ASIC_PORT/evidence/signoff-corners.csv) · [Physical signoff](ASIC_PORT/evidence/acceptance.log) · [Simulation logs](ASIC_PORT/evidence) · [Board results](verification/captures/20261204_143929_128/results.txt)
 
 ## Board verification revision
 
