@@ -1,0 +1,31 @@
+#-----------------------------------------------------------
+# xsim v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Fri Dec  4 13:44:00 2026
+# Process ID: 3364
+# Current directory: C:/vivado_verilog_proj/board_verification/rtl_regressions/alu_adjacent
+# Command line: xsim.exe -log regression.log -mode tcl -source {xsim.dir/regression/xsim_script.tcl}
+# Log file: C:/vivado_verilog_proj/board_verification/rtl_regressions/alu_adjacent/regression.log
+# Journal file: C:/vivado_verilog_proj/board_verification/rtl_regressions/alu_adjacent\xsim.jou
+# Running On        :LAPTOP-N9F2OTPF
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26300
+# Processor Detail  :13th Gen Intel(R) Core(TM) i7-13620H
+# CPU Frequency     :2918 MHz
+# CPU Physical cores:10
+# CPU Logical cores :16
+# Host memory       :16790 MB
+# Swap memory       :16790 MB
+# Total Virtual     :33581 MB
+# Available Virtual :15013 MB
+#-----------------------------------------------------------
+source xsim.dir/regression/xsim_script.tcl
+# xsim {regression} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS 226 ordered ALU results plus reset during multiply and divide
+$finish called at time : 7410 ns : File "C:/vivado_verilog_proj/github_alu/tb_alu_adjacent.v" Line 80
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Dec  4 13:44:02 2026...

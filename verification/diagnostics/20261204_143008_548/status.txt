@@ -1,0 +1,21 @@
+Diagnostic session. Excluded from the passing board results.
+RUN 1 RESET: press and release BTN1.
+Saved run1_reset
+RUN 1 STEP 1 ADD: enter (F F 0 1 0) with five BTN0 presses. Expected result 0x0000.
+Saved run1_step1
+RUN 1 STEP 2 MUL: enter (F F F F 7) with five BTN0 presses. Expected result 0xFE01.
+Saved run1_step2
+RUN 1 STEP 3 DIV: enter (0 7 0 3 8) with five BTN0 presses. Expected result 0x0102.
+Saved run1_step3
+RUN 1 STEP 4 DIV0: enter (3 2 0 0 8) with five BTN0 presses. Expected result 0xFFFF.
+Saved run1_step4
+RUN 2 RESET: press and release BTN1.
+Saved run2_reset
+RUN 2 STEP 1 ADD: enter (F F 0 1 0) with five BTN0 presses. Expected result 0x0000.
+Saved run2_step1
+RUN 2 STEP 2 MUL: enter (F F F F 7) with five BTN0 presses. Expected result 0xFE01.
+Saved run2_step2
+RUN 2 STEP 3 DIV: enter (0 7 0 3 8) with five BTN0 presses. Expected result 0x0102.
+Saved run2_step3
+RUN 2 STEP 4 DIV0: enter (3 2 0 0 8) with five BTN0 presses. Expected result 0xFFFF.
+Saved run2_step4

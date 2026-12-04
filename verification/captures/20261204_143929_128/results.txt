@@ -1,0 +1,9 @@
+PASS switch preflight: FPGA observed 0000 and 1111
+PASS run 1, vector 1: A=FF B=01 op=0 result=0000 flags=3
+PASS run 1, vector 2: A=FF B=FF op=7 result=FE01 flags=4
+PASS run 1, vector 3: A=07 B=03 op=8 result=0102 flags=0
+PASS run 1, vector 4: A=32 B=00 op=8 result=FFFF flags=C
+PASS run 2, vector 1: A=FF B=01 op=0 result=0000 flags=3
+PASS run 2, vector 2: A=FF B=FF op=7 result=FE01 flags=4
+PASS run 2, vector 3: A=07 B=03 op=8 result=0102 flags=0
+PASS run 2, vector 4: A=32 B=00 op=8 result=FFFF flags=C

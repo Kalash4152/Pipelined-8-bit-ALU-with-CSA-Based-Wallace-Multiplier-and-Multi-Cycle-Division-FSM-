@@ -1,0 +1,12 @@
+Diagnostic session. Excluded from the passing board results.
+Saved switches_0000
+Saved switches_1111
+RUN 1 RESET: press and release BTN1.
+Saved run1_reset
+RUN 1 ADD INPUT 1/5: set SW3 SW2 SW1 SW0 to 1111. Wait for PRESS.
+Saved run1_step1_input1
+RUN 1 ADD INPUT 2/5: set SW3 SW2 SW1 SW0 to 1111. Wait for PRESS.
+Saved run1_step1_input2
+RUN 1 ADD INPUT 3/5: set SW3 SW2 SW1 SW0 to 0000. Wait for PRESS.
+Saved run1_step1_input3
+RUN 1 ADD input 3: expected switches 0000, captured 0000 (entry field 3). Start a fresh run.

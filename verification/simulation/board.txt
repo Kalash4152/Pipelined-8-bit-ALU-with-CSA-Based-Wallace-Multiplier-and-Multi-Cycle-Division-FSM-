@@ -1,0 +1,2 @@
+PASS board input sequence, output readout, and reset
+github_alu\verification\simulation\tb_board.v:35: $finish called at 6810000 (1ps)
