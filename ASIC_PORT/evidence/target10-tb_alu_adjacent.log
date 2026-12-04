@@ -1,0 +1,2 @@
+PASS 226 ordered ALU results plus reset during multiply and divide
+tb_alu_adjacent.v:80: $finish called at 7410000 (1ps)

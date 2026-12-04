@@ -1,0 +1,22 @@
+Signal 11 received
+Stack trace:
+ 0# 0x000062DE0EF08AD2 in /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad
+ 1# 0x00007FE89F8419C0 in /nix/store/xx7cm72qy2c0643cm1ipngd87aqwkcdp-glibc-2.40-66/lib/libc.so.6
+ 2# sta::ConcreteCell::portCount() const in /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad
+ 3# sta::equivCellPorts(sta::LibertyCell const*, sta::LibertyCell const*) in /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad
+ 4# sta::equivCellsArcs(sta::LibertyCell const*, sta::LibertyCell const*) in /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad
+ 5# sta::dbStaCbk::inDbInstSwapMasterBefore(odb::dbInst*, odb::dbMaster*) in /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad
+ 6# odb::dbInst::swapMaster(odb::dbMaster*) in /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad
+ 7# 0x000062DE0F4F899E in /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad
+ 8# 0x000062DE0F3F2264 in /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad
+ 9# TclNRRunCallbacks in /nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-tcl-8.6.16/lib/libtcl.so
+10# 0x00007FE8A4FAD2D3 in /nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-tcl-8.6.16/lib/libtcl.so
+11# Tcl_EvalEx in /nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-tcl-8.6.16/lib/libtcl.so
+12# Tcl_Eval in /nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-tcl-8.6.16/lib/libtcl.so
+13# sta::sourceTclFile(char const*, bool, bool, Tcl_Interp*) in /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad
+14# ord::tclInit(Tcl_Interp*) in /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad
+15# Tcl_MainEx in /nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-tcl-8.6.16/lib/libtcl.so
+16# main in /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad
+17# 0x00007FE89F82A4D8 in /nix/store/xx7cm72qy2c0643cm1ipngd87aqwkcdp-glibc-2.40-66/lib/libc.so.6
+18# __libc_start_main in /nix/store/xx7cm72qy2c0643cm1ipngd87aqwkcdp-glibc-2.40-66/lib/libc.so.6
+19# _start in /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad

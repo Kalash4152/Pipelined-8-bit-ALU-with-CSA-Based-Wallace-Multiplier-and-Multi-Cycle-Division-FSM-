@@ -1,0 +1,10 @@
+Placement Analysis
+---------------------------------
+total displacement          0.5 u
+average displacement        0.0 u
+max displacement            0.5 u
+original HPWL           30267.9 u
+legalized HPWL          31233.5 u
+delta HPWL                    3 %
+
+Resized fanout150 to sky130_fd_sc_hd__clkbuf_2

@@ -1,0 +1,38 @@
+error:
+       … while calling the 'import' builtin
+         at «string»:1:2:
+            1| (import <nixpkgs> {}).bashInteractive
+             |  ^
+
+       … while realising the context of a path
+
+       … while calling the 'findFile' builtin
+         at «string»:1:9:
+            1| (import <nixpkgs> {}).bashInteractive
+             |         ^
+
+       error: file 'nixpkgs' was not found in the Nix search path (add it using $NIX_PATH or -I)
+uses bash from your environment
+++ dirname check_netlist.sh
++ cd ./..
++ e=ASIC_PORT/evidence
++ tag=eco10
++ run=ASIC_PORT/runs/eco10
+++ python3 -c 'import json,sys;print(json.load(open(sys.argv[1]))["DESIGN_NAME"])' ASIC_PORT/runs/eco10/resolved.json
++ top=ALU
++ models=/home/kalash/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/verilog
++ [[ ALU == ALU ]]
++ sim tb_alu ALU_TB.v
++ name=tb_alu
++ shift
++ iverilog -g2012 -DFUNCTIONAL -DUNIT_DELAY= -s tb_alu -o ASIC_PORT/evidence/eco10-tb_alu.vvp /home/kalash/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/verilog/primitives.v /home/kalash/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v ASIC_PORT/runs/eco10/final/nl/ALU.nl.v ALU_TB.v
++ timeout 120 vvp ASIC_PORT/evidence/eco10-tb_alu.vvp
++ grep -E 'TOTAL=767 +PASS=767 +FAIL=0' ASIC_PORT/evidence/eco10-tb_alu.log
+TOTAL=767  PASS=767  FAIL=0
++ sim tb_alu_adjacent tb_alu_adjacent.v
++ name=tb_alu_adjacent
++ shift
++ iverilog -g2012 -DFUNCTIONAL -DUNIT_DELAY= -s tb_alu_adjacent -o ASIC_PORT/evidence/eco10-tb_alu_adjacent.vvp /home/kalash/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/verilog/primitives.v /home/kalash/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v ASIC_PORT/runs/eco10/final/nl/ALU.nl.v tb_alu_adjacent.v
++ timeout 120 vvp ASIC_PORT/evidence/eco10-tb_alu_adjacent.vvp
++ grep 'PASS 226 ordered' ASIC_PORT/evidence/eco10-tb_alu_adjacent.log
+PASS 226 ordered ALU results plus reset during multiply and divide

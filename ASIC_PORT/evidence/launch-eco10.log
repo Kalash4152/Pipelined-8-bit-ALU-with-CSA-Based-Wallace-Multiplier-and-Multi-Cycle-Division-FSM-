@@ -1,0 +1,25 @@
+error:
+       … while calling the 'import' builtin
+         at «string»:1:2:
+            1| (import <nixpkgs> {}).bashInteractive
+             |  ^
+
+       … while realising the context of a path
+
+       … while calling the 'findFile' builtin
+         at «string»:1:9:
+            1| (import <nixpkgs> {}).bashInteractive
+             |         ^
+
+       error: file 'nixpkgs' was not found in the Nix search path (add it using $NIX_PATH or -I)
+uses bash from your environment
+++ dirname close_slew.sh
++ cd .
++ run=/home/kalash/asic/github_alu/ASIC_PORT/runs/target10/41-openroad-repairdesignpostgrt
++ export INPUT_DB=/home/kalash/asic/github_alu/ASIC_PORT/runs/target10/41-openroad-repairdesignpostgrt/ALU.odb ECO_DIR=/home/kalash/asic/github_alu/ASIC_PORT/evidence/eco
++ INPUT_DB=/home/kalash/asic/github_alu/ASIC_PORT/runs/target10/41-openroad-repairdesignpostgrt/ALU.odb
++ ECO_DIR=/home/kalash/asic/github_alu/ASIC_PORT/evidence/eco
++ mkdir -p /home/kalash/asic/github_alu/ASIC_PORT/evidence/eco
++ openroad -exit -no_splash eco.tcl
++ python3 - /home/kalash/asic/github_alu/ASIC_PORT/runs/target10/41-openroad-repairdesignpostgrt/state_out.json /home/kalash/asic/github_alu/ASIC_PORT/evidence/eco
++ /usr/bin/time -v -o evidence/eco10-resources.log librelane --run-tag eco10 --from OpenROAD.GlobalRouting --with-initial-state /home/kalash/asic/github_alu/ASIC_PORT/evidence/eco/state.json -c RUN_POST_GRT_DESIGN_REPAIR=false config.json

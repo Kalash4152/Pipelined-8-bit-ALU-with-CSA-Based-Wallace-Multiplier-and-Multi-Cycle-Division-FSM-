@@ -1,5 +1,11 @@
 # Pipelined 8-bit ALU with Wallace Multiplier and Division FSM
 
+## ASIC layout at 100 MHz
+
+LibreLane 3.0.17 routed the `ALU` core with the sky130A high-density standard-cell library. At the 10 ns clock target, the worst setup slack was **+0.279 ns** and the worst hold slack was **+0.109 ns** across nine extracted timing corners. Setup and hold total negative slack were zero. [Final GDSII](ASIC_PORT/final/gds/ALU.gds) · [Build report](ASIC_PORT/STATUS.md) · [Per-corner timing](ASIC_PORT/evidence/signoff-corners.csv)
+
+Routing, Magic and KLayout reported zero DRC violations. Antenna checks passed and LVS matched. The final rerouted netlist passed all 767 functional vectors and 226 ordered results, including reset during multiply and divide. [Signoff and simulation evidence](ASIC_PORT/evidence)
+
 ## Board verification revision
 
 The local Arty image uses the corrected nine-op ALU. Issue an operation when vin and ready are both high and sample Y and flags on valid_out. MUL and DIV can stall issue. DIV returns {remainder, quotient}, or FFFF with overflow on a zero divisor. Unsupported opcodes also return FFFF with the error flag set, sign set, and carry and zero clear. Reset blocks acceptance and discards in-flight operations. The carry-save multiplier and restoring divider remain unsigned. The board wrapper accepts A and B as four nibbles followed by the opcode on BTN0. BTN1 resets. Switch pages 0, 1, 2 and 3 display result low, result high, status and entry position. ALU_TB.v checks values and flags. tb_alu_adjacent.v checks mixed-latency ordering and recovery after reset during multiply or divide. The historical description below documents the original revision.
