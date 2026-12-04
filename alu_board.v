@@ -63,6 +63,14 @@ module alu_board (
             3: LED = {5'b0,field};
         endcase
     end
+    // Clocked snapshot for the FPGA JTAG capture.
+    // [56] completed, [55:48] LED, [47:44] flags of y, [43:28] y,
+    // [27:20] B, [19:12] A, [11] valid, [10] ready, [9] issue,
+    // [8] reset, [7] press, [6:4] entry field, [3:0] synchronized switches.
+    (* MARK_DEBUG = "TRUE", DONT_TOUCH = "TRUE" *) reg [56:0] panel_trace;
+    always @(posedge CLK100MHZ)
+        panel_trace <= {completed, LED, ov, si, c, z, y, b, a,
+                        valid, ready, issue, reset, press, field, sw_sync};
 endmodule
 module btn_conditioner #(
     parameter COUNT_MAX = 2_000_000   // ~20ms @100MHz
