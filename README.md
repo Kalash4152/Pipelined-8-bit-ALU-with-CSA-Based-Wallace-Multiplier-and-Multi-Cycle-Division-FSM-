@@ -1,5 +1,9 @@
 # Pipelined 8-bit ALU with Wallace Multiplier and Division FSM
 
+## Board verification revision
+
+The local Arty image uses the corrected nine-op ALU. Issue an operation when vin and ready are both high and sample Y and flags on valid_out. MUL and DIV can stall issue. DIV returns {remainder, quotient}, or FFFF with overflow on a zero divisor. Unsupported opcodes also return FFFF with the error flag set, sign set, and carry and zero clear. Reset blocks acceptance and discards in-flight operations. The carry-save multiplier and restoring divider remain unsigned. The board wrapper accepts A and B as four nibbles followed by the opcode on BTN0. BTN1 resets. Switch pages 0, 1, 2 and 3 display result low, result high, status and entry position. ALU_TB.v checks values and flags. tb_alu_adjacent.v checks mixed-latency ordering and recovery after reset during multiply or divide. The historical description below documents the original revision.
+
 ## 📌 Overview
 
 This project implements a **4-stage pipelined 8-bit ALU** in Verilog with mixed-latency execution units. The design integrates fast combinational operations, a **carry-save (CSA) based pipelined multiplier**, and a **multi-cycle restoring division FSM**, with proper result-valid synchronization and flag alignment.
